@@ -1,4 +1,6 @@
-# acdemia-space
+# acdemia-artifacts
+
+> كان اسمه `acdemia-space` (تغيّر 18 ديسمبر 2026). المشغّل: `https://syncbumousa-crypto.github.io/acdemia-artifacts/run.html`
 
 مشغّلُ مساحات [أكاديميا](https://acdemia.com) المعزولة — ROADMAP-MCP2 (م٠).
 
